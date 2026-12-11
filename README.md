@@ -1,15 +1,15 @@
-# 🗃️ SQL Top 50
+# SQL Top 50
 
 My MySQL solutions to all 50 problems in LeetCode's [Top SQL 50](https://leetcode.com/studyplan/top-sql-50/) study plan.
 
-## 🌟 Highlights
+## Highlights
 
 - All 50 problems solved: 32 easy, 17 medium and 1 hard
 - 29 solutions use `GROUP BY`, 18 use joins and 16 use subqueries
 - Sorted into the plan's 7 topics, from basic `SELECT` to string functions and regex
 - One folder per problem, with the problem statement next to the solution
 
-## ℹ️ Overview
+## Overview
 
 I worked through the plan in early 2025 to get comfortable with SQL beyond the basics: joining tables, aggregating and grouping data, and turning raw rows into answers. Each folder contains:
 
@@ -18,11 +18,11 @@ I worked through the plan in early 2025 to get comfortable with SQL beyond the b
 
 To try a solution, open the problem on LeetCode, choose MySQL and paste in the query.
 
-## ✍️ Author
+## Author
 
 Valdemar Støvring Storgaard, Datamatiker student in Copenhagen. More at [vstov.dk](https://vstov.dk).
 
-## 📋 Problems
+## Problems
 
 ### Select
 
