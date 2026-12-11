@@ -1,10 +1,30 @@
-# SQL Top 50
+# 🗃️ SQL Top 50
 
-My solutions to LeetCode's [Top SQL 50](https://leetcode.com/studyplan/top-sql-50/) study plan, all 50 problems, written in MySQL.
+My MySQL solutions to all 50 problems in LeetCode's [Top SQL 50](https://leetcode.com/studyplan/top-sql-50/) study plan.
 
-The plan goes from basic `SELECT` and joins through aggregation, grouping and subqueries to string functions and regex. Each problem has its own folder with the problem statement (`README.md`) and my accepted solution (`solution.sql`).
+## 🌟 Highlights
 
-## Select
+- All 50 problems solved: 32 easy, 17 medium and 1 hard
+- 29 solutions use `GROUP BY`, 18 use joins and 16 use subqueries
+- Sorted into the plan's 7 topics, from basic `SELECT` to string functions and regex
+- One folder per problem, with the problem statement next to the solution
+
+## ℹ️ Overview
+
+I worked through the plan in early 2025 to get comfortable with SQL beyond the basics: joining tables, aggregating and grouping data, and turning raw rows into answers. Each folder contains:
+
+- `README.md`: the problem statement and tables
+- `solution.sql`: my accepted solution
+
+To try a solution, open the problem on LeetCode, choose MySQL and paste in the query.
+
+## ✍️ Author
+
+Valdemar Støvring Storgaard, Datamatiker student in Copenhagen. More at [vstov.dk](https://vstov.dk).
+
+## 📋 Problems
+
+### Select
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -14,7 +34,7 @@ The plan goes from basic `SELECT` and joins through aggregation, grouping and su
 | 4 | [Article Views I](https://leetcode.com/problems/article-views-i/) | Easy | [solution.sql](01-select/article-views-i/solution.sql) |
 | 5 | [Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) | Easy | [solution.sql](01-select/invalid-tweets/solution.sql) |
 
-## Basic Joins
+### Basic Joins
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -28,7 +48,7 @@ The plan goes from basic `SELECT` and joins through aggregation, grouping and su
 | 8 | [Managers with at Least 5 Direct Reports](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/) | Medium | [solution.sql](02-basic-joins/managers-with-at-least-5-direct-reports/solution.sql) |
 | 9 | [Confirmation Rate](https://leetcode.com/problems/confirmation-rate/) | Medium | [solution.sql](02-basic-joins/confirmation-rate/solution.sql) |
 
-## Basic Aggregate Functions
+### Basic Aggregate Functions
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -41,7 +61,7 @@ The plan goes from basic `SELECT` and joins through aggregation, grouping and su
 | 7 | [Immediate Food Delivery II](https://leetcode.com/problems/immediate-food-delivery-ii/) | Medium | [solution.sql](03-basic-aggregate-functions/immediate-food-delivery-ii/solution.sql) |
 | 8 | [Game Play Analysis IV](https://leetcode.com/problems/game-play-analysis-iv/) | Medium | [solution.sql](03-basic-aggregate-functions/game-play-analysis-iv/solution.sql) |
 
-## Sorting and Grouping
+### Sorting and Grouping
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -53,7 +73,7 @@ The plan goes from basic `SELECT` and joins through aggregation, grouping and su
 | 6 | [Biggest Single Number](https://leetcode.com/problems/biggest-single-number/) | Easy | [solution.sql](04-sorting-and-grouping/biggest-single-number/solution.sql) |
 | 7 | [Customers Who Bought All Products](https://leetcode.com/problems/customers-who-bought-all-products/) | Medium | [solution.sql](04-sorting-and-grouping/customers-who-bought-all-products/solution.sql) |
 
-## Advanced Select and Joins
+### Advanced Select and Joins
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -65,7 +85,7 @@ The plan goes from basic `SELECT` and joins through aggregation, grouping and su
 | 6 | [Last Person to Fit in the Bus](https://leetcode.com/problems/last-person-to-fit-in-the-bus/) | Medium | [solution.sql](05-advanced-select-and-joins/last-person-to-fit-in-the-bus/solution.sql) |
 | 7 | [Count Salary Categories](https://leetcode.com/problems/count-salary-categories/) | Medium | [solution.sql](05-advanced-select-and-joins/count-salary-categories/solution.sql) |
 
-## Subqueries
+### Subqueries
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -77,7 +97,7 @@ The plan goes from basic `SELECT` and joins through aggregation, grouping and su
 | 6 | [Investments in 2016](https://leetcode.com/problems/investments-in-2016/) | Medium | [solution.sql](06-subqueries/investments-in-2016/solution.sql) |
 | 7 | [Department Top Three Salaries](https://leetcode.com/problems/department-top-three-salaries/) | Hard | [solution.sql](06-subqueries/department-top-three-salaries/solution.sql) |
 
-## Advanced String Functions / Regex / Clause
+### Advanced String Functions / Regex / Clause
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
